@@ -1,0 +1,12 @@
+# build output
+/ui
+/ui.exe
+nimcache/
+tests/test_fmlogic
+tests/test_appstate
+tests/test_fmlogic.exe
+tests/test_appstate.exe
+
+# misc
+*.log
+core
